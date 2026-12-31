@@ -1,0 +1,12 @@
+{
+  "python": "3.11.14",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "packages": {
+    "numpy": "2.0.2",
+    "pandas": "2.3.2",
+    "scipy": "1.15.3",
+    "torch": "2.7.1+cu128",
+    "matplotlib": "3.9.4",
+    "tabm": "0.0.3"
+  }
+}

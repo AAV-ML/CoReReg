@@ -1,0 +1,146 @@
+[
+  {
+    "figure": "Bio1_positions_and_phenotypes",
+    "pixels": [
+      6184,
+      2229
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "svg_text_elements": 145
+  },
+  {
+    "figure": "Bio2_all_position_pairs",
+    "pixels": [
+      4320,
+      3549
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "svg_text_elements": 183
+  },
+  {
+    "figure": "Bio3_residue_profiles",
+    "pixels": [
+      6236,
+      5469
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "svg_text_elements": 211
+  },
+  {
+    "figure": "Bio4_HepG2_bind_residue_pairs",
+    "pixels": [
+      5697,
+      2709
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "svg_text_elements": 93
+  },
+  {
+    "figure": "Bio4_HepG2_tr_residue_pairs",
+    "pixels": [
+      5697,
+      2709
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "svg_text_elements": 95
+  },
+  {
+    "figure": "Bio4_Liver_residue_pairs",
+    "pixels": [
+      5697,
+      2709
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "svg_text_elements": 97
+  },
+  {
+    "figure": "Bio4_Production2_residue_pairs",
+    "pixels": [
+      5697,
+      2709
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "svg_text_elements": 93
+  },
+  {
+    "figure": "Bio4_Production_residue_pairs",
+    "pixels": [
+      5697,
+      2709
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "svg_text_elements": 95
+  },
+  {
+    "figure": "Bio4_THLE_bind_residue_pairs",
+    "pixels": [
+      5697,
+      2709
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "svg_text_elements": 97
+  },
+  {
+    "figure": "Bio4_THLE_tr_residue_pairs",
+    "pixels": [
+      5697,
+      2709
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "svg_text_elements": 93
+  },
+  {
+    "figure": "Bio5_prompt_attention",
+    "pixels": [
+      6056,
+      3129
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "svg_text_elements": 129
+  },
+  {
+    "figure": "Bio6_attention_diagnostics",
+    "pixels": [
+      5469,
+      2049
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "svg_text_elements": 34
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "source_url": "https://raw.githubusercontent.com/vector-engineering/fit4function/6bfc2ebfe4abcd45cc6fe737e4700242a5090fee/data/fit4function_library_screens.csv",
+  "repository_ref": "6bfc2ebfe4abcd45cc6fe737e4700242a5090fee",
+  "sha256": "29e509dc8a6c412c9b6d1ca90e537062273c1667b32973ff12b4ba92f6506351",
+  "git_blob_sha1": "2edb842d1a924352c4d5687f5c8094d4ae53f19c",
+  "git_tree_blob_matches": true,
+  "bytes": 10781880,
+  "paper": "https://doi.org/10.1038/s41467-024-50555-y",
+  "paper_author_repository_copy": "https://escholarship.org/content/qt6nx1d745/qt6nx1d745_noSplash_8b6eb164736be68af3cf66ace549f361.pdf",
+  "audit_date": "2026-12-11",
+  "status": "Existing downloaded data matches saved official Git tree; no raw NGS reprocessing"
+}

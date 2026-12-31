@@ -1,0 +1,216 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "seed": 17,
+      "amfusion": false,
+      "backbone": "original",
+      "parameters": 747936,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 17,
+      "amfusion": false,
+      "backbone": "residual",
+      "parameters": 747936,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 17,
+      "amfusion": false,
+      "backbone": "quadratic",
+      "parameters": 748960,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 17,
+      "amfusion": true,
+      "backbone": "original",
+      "parameters": 765286,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 17,
+      "amfusion": true,
+      "backbone": "residual",
+      "parameters": 765286,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 17,
+      "amfusion": true,
+      "backbone": "quadratic",
+      "parameters": 766310,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 43,
+      "amfusion": false,
+      "backbone": "original",
+      "parameters": 747936,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 43,
+      "amfusion": false,
+      "backbone": "residual",
+      "parameters": 747936,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 43,
+      "amfusion": false,
+      "backbone": "quadratic",
+      "parameters": 748960,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 43,
+      "amfusion": true,
+      "backbone": "original",
+      "parameters": 765286,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 43,
+      "amfusion": true,
+      "backbone": "residual",
+      "parameters": 765286,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 43,
+      "amfusion": true,
+      "backbone": "quadratic",
+      "parameters": 766310,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 44,
+      "amfusion": false,
+      "backbone": "original",
+      "parameters": 747936,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 44,
+      "amfusion": false,
+      "backbone": "residual",
+      "parameters": 747936,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 44,
+      "amfusion": false,
+      "backbone": "quadratic",
+      "parameters": 748960,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 44,
+      "amfusion": true,
+      "backbone": "original",
+      "parameters": 765286,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 44,
+      "amfusion": true,
+      "backbone": "residual",
+      "parameters": 765286,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 44,
+      "amfusion": true,
+      "backbone": "quadratic",
+      "parameters": 766310,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 45,
+      "amfusion": false,
+      "backbone": "original",
+      "parameters": 747936,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 45,
+      "amfusion": false,
+      "backbone": "residual",
+      "parameters": 747936,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 45,
+      "amfusion": false,
+      "backbone": "quadratic",
+      "parameters": 748960,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 45,
+      "amfusion": true,
+      "backbone": "original",
+      "parameters": 765286,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 45,
+      "amfusion": true,
+      "backbone": "residual",
+      "parameters": 765286,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 45,
+      "amfusion": true,
+      "backbone": "quadratic",
+      "parameters": 766310,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 46,
+      "amfusion": false,
+      "backbone": "original",
+      "parameters": 747936,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 46,
+      "amfusion": false,
+      "backbone": "residual",
+      "parameters": 747936,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 46,
+      "amfusion": false,
+      "backbone": "quadratic",
+      "parameters": 748960,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 46,
+      "amfusion": true,
+      "backbone": "original",
+      "parameters": 765286,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 46,
+      "amfusion": true,
+      "backbone": "residual",
+      "parameters": 765286,
+      "exact_state_and_prediction": true
+    },
+    {
+      "seed": 46,
+      "amfusion": true,
+      "backbone": "quadratic",
+      "parameters": 766310,
+      "exact_state_and_prediction": true
+    }
+  ],
+  "test_labels_read": false
+}

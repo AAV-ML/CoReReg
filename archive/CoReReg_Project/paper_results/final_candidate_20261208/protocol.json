@@ -1,0 +1,860 @@
+{
+  "date": "2026-12-08",
+  "candidate": "am_quadratic",
+  "plan": [
+    {
+      "task": "production",
+      "model": "tabm",
+      "seed": 17,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\production\\000\\s17"
+    },
+    {
+      "task": "production",
+      "model": "tabm",
+      "seed": 43,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\production\\000\\s43"
+    },
+    {
+      "task": "production",
+      "model": "tabm",
+      "seed": 44,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\production\\000\\s44"
+    },
+    {
+      "task": "production",
+      "model": "tabm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "tabm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "residual",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "residual",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "residual",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "residual",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "residual",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "quadratic",
+      "seed": 17,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage1_factorial8_20261203\\runs\\row4\\s17"
+    },
+    {
+      "task": "production",
+      "model": "quadratic",
+      "seed": 43,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage1_factorial8_20261203\\runs\\row4\\s43"
+    },
+    {
+      "task": "production",
+      "model": "quadratic",
+      "seed": 44,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage1_factorial8_20261203\\runs\\row4\\s44"
+    },
+    {
+      "task": "production",
+      "model": "quadratic",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "quadratic",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "am_tabm",
+      "seed": 17,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\production\\001\\s17"
+    },
+    {
+      "task": "production",
+      "model": "am_tabm",
+      "seed": 43,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\production\\001\\s43"
+    },
+    {
+      "task": "production",
+      "model": "am_tabm",
+      "seed": 44,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\production\\001\\s44"
+    },
+    {
+      "task": "production",
+      "model": "am_tabm",
+      "seed": 45,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage2_mechanism_20261208\\runs\\original\\s45"
+    },
+    {
+      "task": "production",
+      "model": "am_tabm",
+      "seed": 46,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage2_mechanism_20261208\\runs\\original\\s46"
+    },
+    {
+      "task": "production",
+      "model": "am_residual",
+      "seed": 17,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage2_mechanism_20261208\\runs\\residual\\s17"
+    },
+    {
+      "task": "production",
+      "model": "am_residual",
+      "seed": 43,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage2_mechanism_20261208\\runs\\residual\\s43"
+    },
+    {
+      "task": "production",
+      "model": "am_residual",
+      "seed": 44,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage2_mechanism_20261208\\runs\\residual\\s44"
+    },
+    {
+      "task": "production",
+      "model": "am_residual",
+      "seed": 45,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage2_mechanism_20261208\\runs\\residual\\s45"
+    },
+    {
+      "task": "production",
+      "model": "am_residual",
+      "seed": 46,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage2_mechanism_20261208\\runs\\residual\\s46"
+    },
+    {
+      "task": "production",
+      "model": "am_quadratic",
+      "seed": 17,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage1_factorial8_20261203\\runs\\row7\\s17"
+    },
+    {
+      "task": "production",
+      "model": "am_quadratic",
+      "seed": 43,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage1_factorial8_20261203\\runs\\row7\\s43"
+    },
+    {
+      "task": "production",
+      "model": "am_quadratic",
+      "seed": 44,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage1_factorial8_20261203\\runs\\row7\\s44"
+    },
+    {
+      "task": "production",
+      "model": "am_quadratic",
+      "seed": 45,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage2_mechanism_20261208\\runs\\quadratic\\s45"
+    },
+    {
+      "task": "production",
+      "model": "am_quadratic",
+      "seed": 46,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage2_mechanism_20261208\\runs\\quadratic\\s46"
+    },
+    {
+      "task": "production",
+      "model": "mlp",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "mlp",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "mlp",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "mlp",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "mlp",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "cnn",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "cnn",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "cnn",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "cnn",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "cnn",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "fit4function_lstm",
+      "seed": 17,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\full_fusion_benchmark_s17_20261111\\production\\lstm\\s17"
+    },
+    {
+      "task": "production",
+      "model": "fit4function_lstm",
+      "seed": 43,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\data_new_fit4function_lstm\\s43"
+    },
+    {
+      "task": "production",
+      "model": "fit4function_lstm",
+      "seed": 44,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\data_new_fit4function_lstm\\s44"
+    },
+    {
+      "task": "production",
+      "model": "fit4function_lstm",
+      "seed": 45,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\data_new_fit4function_lstm\\s45"
+    },
+    {
+      "task": "production",
+      "model": "fit4function_lstm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "ridge",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "ridge",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "ridge",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "ridge",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "ridge",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "random_forest",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "random_forest",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "random_forest",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "random_forest",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "random_forest",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "hist_gradient_boosting",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "hist_gradient_boosting",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "hist_gradient_boosting",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "hist_gradient_boosting",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "production",
+      "model": "hist_gradient_boosting",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "tabm",
+      "seed": 17,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\huang_ly6a\\000\\s17"
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "tabm",
+      "seed": 43,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\huang_ly6a\\000\\s43"
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "tabm",
+      "seed": 44,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\huang_ly6a\\000\\s44"
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "tabm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "tabm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "residual",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "residual",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "residual",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "residual",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "residual",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "quadratic",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "quadratic",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "quadratic",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "quadratic",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "quadratic",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "am_tabm",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "am_tabm",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "am_tabm",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "am_tabm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "am_tabm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "am_residual",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "am_residual",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "am_residual",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "am_residual",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "am_residual",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "am_quadratic",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "am_quadratic",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "am_quadratic",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "am_quadratic",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6a",
+      "model": "am_quadratic",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "tabm",
+      "seed": 17,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\huang_ly6c1\\000\\s17"
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "tabm",
+      "seed": 43,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\huang_ly6c1\\000\\s43"
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "tabm",
+      "seed": 44,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\huang_ly6c1\\000\\s44"
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "tabm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "tabm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "residual",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "residual",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "residual",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "residual",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "residual",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "quadratic",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "quadratic",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "quadratic",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "quadratic",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "quadratic",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "am_tabm",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "am_tabm",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "am_tabm",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "am_tabm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "am_tabm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "am_residual",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "am_residual",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "am_residual",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "am_residual",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "am_residual",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "am_quadratic",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "am_quadratic",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "am_quadratic",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "am_quadratic",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "huang_ly6c1",
+      "model": "am_quadratic",
+      "seed": 46,
+      "reuse": null
+    }
+  ],
+  "seeds": [
+    17,
+    43,
+    44,
+    45,
+    46
+  ],
+  "parameters": {
+    "tabm": 747936,
+    "residual": 747936,
+    "quadratic": 748960,
+    "am_tabm": 765286,
+    "am_residual": 765286,
+    "am_quadratic": 766310,
+    "mlp": 598017,
+    "cnn": 286977,
+    "fit4function_lstm": 103061
+  },
+  "architecture": "One-hot 7x20 -> unchanged AMFusion -> channel-adaptive quadratic-residual TabM -> native32 mean regression; no spectrum.",
+  "training": {
+    "epochs": 300,
+    "patience": 30,
+    "min_delta": 1e-05,
+    "batch": 256,
+    "core_lr": 0.002,
+    "module_lr": 0.001,
+    "weight_decay": 0.0003,
+    "clip": 1.0,
+    "scheduler": "ReduceLROnPlateau patience8 factor0.5",
+    "epoch0": true,
+    "training_seed_offset": 1000,
+    "loss": "per-native-head MSE",
+    "label": "identity, no new scaling",
+    "selection": "historical float32 validation RMSE"
+  },
+  "baselines": {
+    "mlp": "140-512-512-512-1, ReLU dropout0.1; AdamW0.002, remaining core training rules",
+    "cnn": "Conv20->128->128 kernel3 pad1, flatten896->256->1, ReLU dropout0.1; same core training rules",
+    "fit4function_lstm": "author architecture with historical hard-sigmoid gates140/20, Adam0.001 epsilon1e-7 batch500; PCG64 seed+1000, no scheduler/clip, max300 patience30 min_delta1e-5, no epoch0. Author architecture reproduction with project validation stopping; not original publication protocol.",
+    "ridge": {
+      "alpha": 1.0,
+      "fit_intercept": true,
+      "solver": "cholesky",
+      "deterministic_fit_once": true
+    },
+    "random_forest": {
+      "n_estimators": 300,
+      "min_samples_leaf": 2,
+      "max_features": 1.0,
+      "n_jobs": 4
+    },
+    "hist_gradient_boosting": {
+      "max_iter": 300,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31,
+      "l2_regularization": 0.01,
+      "early_stopping": false
+    }
+  },
+  "comparison": "All120 result cells reported. Ridge fitted once and predictions referenced for five nominal seeds; zero SD is deterministic, not five stochastic fits. No cross-seed ensemble.",
+  "generalization": "Each Huang task retrained from scratch on archived24000/5000 split; no Production transfer weights. Same Huang study and historical reused tests, not zero-shot or new blind testing.",
+  "test_policy": "No test metrics until all120 checkpoints/estimators sealed. Production30549 historical test; label arrays not parsed during registration/training. No tuning after test.",
+  "evaluation": "float64 metrics from per-sample exported targets/predictions; checkpoint selection retains original float32 arithmetic. Five metrics and sample SD; paired deltas, no unsupported significance claims.",
+  "resources": "One local GPU, four CPU threads; sequential fits; per-epoch resume checkpoints, 1800s resumable chunks. No paid compute.",
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "cpu_threads": 4,
+    "packages": {
+      "torch": "2.7.1+cu128",
+      "tabm": "0.0.3",
+      "numpy": "2.0.2",
+      "pandas": "2.3.2",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.6.1",
+      "joblib": "1.6.0",
+      "matplotlib": "3.9.4"
+    }
+  },
+  "data": {
+    "data\\huang_ly6a\\development.csv": "8747c7a30be0ddb1e094b9820a954eac7b6f900deac3c85fc46829826757aab6",
+    "data\\huang_ly6a\\heldout_targets.csv": "366a8d51e276c87343c9d82e819af3f3ebf3a8a5a519576257a70b50eece86d8",
+    "data\\huang_ly6a\\metadata.json": "6edde5ea72aea259336697e0555ff6809700d4707ed02c772540ddf3f64a8400",
+    "data\\huang_ly6a\\test_inputs.csv": "e6390282375b5774ae6431d23a9533e733328d7de4fdca8726dc906fca4f7ea4",
+    "data\\huang_ly6c1\\development.csv": "640e1f9a9b4815c7203407a9e5022c9b8a991522ad497d0c7efc76685e16ccf6",
+    "data\\huang_ly6c1\\heldout_targets.csv": "ae37143c050db824785c9613f67beaf0e0a5b7a8f65afb03297b24407c2b50e2",
+    "data\\huang_ly6c1\\metadata.json": "21f1dd6277465cceb05fd57dfaefc4d2e4460017c96bf3abcf1ca3ce028ce4c3",
+    "data\\huang_ly6c1\\test_inputs.csv": "bfc723a58f6b5c69f326365e504494541822fd103f008187b2b2972efdeceed3",
+    "data\\production\\development.csv": "10c18c1a758d3374dc8590f41b1828d142799f650e2b47837ddbdecf7987f19c",
+    "data\\production\\development.npz": "42d03a22ea841063069a7cbc5a792b603e6178c83d5266a4b40ed283260ec78d",
+    "data\\production\\test.npz": "b618bf4f3b61f6da0006d761aaae3ce6a314612e4b9174f0a9f3da421bfce7e1"
+  },
+  "code": {
+    "register.py": "663486ed1a60a07451ef9438b7419b9ea5d2a93bedf481aeaa70457bdf1c398f",
+    "train.py": "e1d523eb4b516dfc2d06cadba605b5b792333c4237597a24ddde5f28d1272dc6",
+    "src\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src\\baselines.py": "860edf3a0f9c7890855067083b8a413d45e141c58d94a222a4594f503a097f51",
+    "src\\common.py": "4c242f9a269ac80c280705414371bcc59634045ac547f4d522b49080df5596c0",
+    "src\\fit4function.py": "b9b503c25e42a51bda9a1c8e8641346e7142290f8bf013894f9d74f51a2e8b7b",
+    "src\\model.py": "12f2dd809482609e5b02a166ab0d17144615b11424b53f61890e08652d84e49f"
+  },
+  "reused_checkpoints": {
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\production\\000\\s17\\best.pt": "880148d956295731869d1d16c347746676a3d6cf24dac2b3b74d963bc5ca463a",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\production\\000\\s43\\best.pt": "2966340190f5e3a2a979d3b04129fb1bb765346370157a58d195670cdcef5344",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\production\\000\\s44\\best.pt": "12018dc037a5d959c05ca4a13791d9938292a7915c76eeb6a65f6e474025e92b",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage1_factorial8_20261203\\runs\\row4\\s17\\best.pt": "f6cc1c6b8bc937d4b3648224e7de78e2151546de484e68be814dbf9a6314e80b",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage1_factorial8_20261203\\runs\\row4\\s43\\best.pt": "b6a9c04dddb7c5822986e19ef1f55596c8da59dfe9a0b5fede7fbf650bcdbf7c",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage1_factorial8_20261203\\runs\\row4\\s44\\best.pt": "c907a4c15d01951767b4b4b4e302fae91d4b9840995e52419e9c831f6c843266",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\production\\001\\s17\\best.pt": "6ecd0ec0324c2de626ff641c884683fe667656e5255e4e5f77458435602a8d9d",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\production\\001\\s43\\best.pt": "ebc4a0700e0de871bcbb750a11de9cde39a5d637f29cd5f04e627372ab9b76f7",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\production\\001\\s44\\best.pt": "03e85b70d548aa401efd3e7da2f59dc0644b8d5a382e1da8046681eca4b47f6f",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage2_mechanism_20261208\\runs\\original\\s45\\best.pt": "ce268b0fd4f1b9351c147361bcdd1f41928db1e2b7cdebb9df46852e01033ead",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage2_mechanism_20261208\\runs\\original\\s46\\best.pt": "1e31590c9668120dd3e8065fc8e2530eab2dbfce15457b99275d868f3747e41e",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage2_mechanism_20261208\\runs\\residual\\s17\\best.pt": "6591ec2ae853c85e11a75830cb05b9e0edebf83c289407b31bed04e193698589",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage2_mechanism_20261208\\runs\\residual\\s43\\best.pt": "e05f32dbea63f5b6dff5d0a2a5138ce7fb54d0d271e1df299c4a7306e380e55d",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage2_mechanism_20261208\\runs\\residual\\s44\\best.pt": "e12359ea3498568a371f14bb83dae6bcc4b663776531dbf9ee69bab445b85810",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage2_mechanism_20261208\\runs\\residual\\s45\\best.pt": "de7575afa979bcaeb313a510c057f6996b58f18f4a4b4f82189c127c51b06d8c",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage2_mechanism_20261208\\runs\\residual\\s46\\best.pt": "2572aee906730c73624223898a9fc1d54469518009ea3926efe2de82d90d801e",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage1_factorial8_20261203\\runs\\row7\\s17\\best.pt": "846afb17a833d79f6434bf6c32b84696a2a6f27c46677245595fdb3db3fb3a4c",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage1_factorial8_20261203\\runs\\row7\\s43\\best.pt": "2197f86ba7672722c7861ba8b7e7ccecb6a5b821400ce235534d179570973185",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage1_factorial8_20261203\\runs\\row7\\s44\\best.pt": "d0ad592cd7742691849133ae588e5cd5036d3bfebeb4a0b086d518f0ee384408",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage2_mechanism_20261208\\runs\\quadratic\\s45\\best.pt": "6fe154f240577682607c7f6353118b969d34bd88916cc3998db4eec009ae49cd",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\paper_stage2_mechanism_20261208\\runs\\quadratic\\s46\\best.pt": "cc33718e59c434234be98baaa5d3fd72cfc2373bdf3ecf6d9c14d94e0192c3e7",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\huang_ly6a\\000\\s17\\best.pt": "9d462a1cbe33630d4576cafbb0afc47167c13925916ae2a4d188f3955127e489",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\huang_ly6a\\000\\s43\\best.pt": "a84443b0a0edc6d98ef197615ad695fcfbb18f8811f46437a7496b9fabbf256a",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\huang_ly6a\\000\\s44\\best.pt": "f4bc7970c70d1a355ca9a73aff837dcdf50428783a087f27e15717255c38ad6f",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\huang_ly6c1\\000\\s17\\best.pt": "a67b5e1f417c4530bfdb4f09cad1de6ae1168bf50d5bcdca71699b91565218b9",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\huang_ly6c1\\000\\s43\\best.pt": "af92abdcb012aab60b7c3238ac2927757bd81c64bb86927f221552a7bc9cddce",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\canonical20_20261126\\runs\\huang_ly6c1\\000\\s44\\best.pt": "b7bb3fbb301dc41f8bdd06328ae9a0cf1f8c9549f004f7b24aef75e0cc6ada7b",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\full_fusion_benchmark_s17_20261111\\production\\lstm\\s17\\best.pt": "12098e5a0434daf72d31bb1dce455f3ee6f8ccddfd9a83e4f050d2ec698219d1",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\data_new_fit4function_lstm\\s43\\best.pt": "495b3c9ddbf67f9ed62eeba03c1699477e8cbe700a43e728339497ff87a0e7aa",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\data_new_fit4function_lstm\\s44\\best.pt": "981862f19306213714cca434e49661a6276b25abf6a2a3ff0999a8e0dfd4addd",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\data_new_fit4function_lstm\\s45\\best.pt": "0a9a6c6e0bcd7c91738e756c142e4769d65b56f28c87f6024b5553349e6c788c"
+  },
+  "initialization_audit_sha256": "cc97b9bfe8f0db935aad97f00b02abb394303d44ea8de7bc32cb71a704eef86a"
+}

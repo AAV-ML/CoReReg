@@ -1,0 +1,46 @@
+{
+  "candidate": "am_quadratic",
+  "contrasts": [
+    [
+      "residual",
+      "tabm"
+    ],
+    [
+      "quadratic",
+      "residual"
+    ],
+    [
+      "quadratic",
+      "tabm"
+    ],
+    [
+      "am_residual",
+      "am_tabm"
+    ],
+    [
+      "am_quadratic",
+      "am_residual"
+    ],
+    [
+      "am_quadratic",
+      "am_tabm"
+    ],
+    [
+      "am_tabm",
+      "tabm"
+    ],
+    [
+      "am_residual",
+      "residual"
+    ],
+    [
+      "am_quadratic",
+      "quadratic"
+    ]
+  ],
+  "metric_gain": "comparator-candidate for RMSE/MAE, candidate-comparator for other metrics",
+  "strata": "training-target quintiles, outer bounds +/-infinity",
+  "ecdf": "401 points from0 to largest observed absolute error, all models/seeds, no clipping",
+  "hypothesis_tests": "none",
+  "code_sha256": "d43069149fda6da363509479ec2ae1468c0b64d09e5745c4a0692398ccefcbc9"
+}

@@ -1,0 +1,19 @@
+{
+  "candidate": "am_quadratic",
+  "checkpoint_seal_sha256": "17a35db513cba6bc558237d73ec56113c5f95f61eb5c77e3a77379b714c91857",
+  "code_sha256": "4546ca995c75b68616abafa7ae1f18599170b9c0d671706e8007115f276ae884",
+  "metrics": [
+    "RMSE",
+    "MAE",
+    "R2",
+    "Pearson",
+    "Spearman"
+  ],
+  "precision": "float64 metric arithmetic on preserved targets and saved predictions",
+  "partition": "historical_reused_test",
+  "no_test_selection": true,
+  "paired": "matched-seed candidate against every comparator, plus nine prespecified two-factor contrasts on six TabM variants",
+  "errors": "signed residual, abs and squared error; quantiles and strata defined from training-target quintiles",
+  "inference": "512 fixed training inputs;5 warmups20 repeats; synchronous latency includes native head averaging; CPU/GPU separated",
+  "cross_seed_ensemble": false
+}

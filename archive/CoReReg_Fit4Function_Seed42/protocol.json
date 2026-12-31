@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-13",
+  "candidate": "am_quadratic",
+  "tasks": [
+    "Production",
+    "Production2",
+    "HepG2_bind",
+    "HepG2_tr",
+    "THLE_bind",
+    "THLE_tr",
+    "Liver"
+  ],
+  "models": [
+    "fit4function_lstm",
+    "tabm",
+    "am_tabm",
+    "am_residual",
+    "am_quadratic"
+  ],
+  "seeds": [
+    42
+  ],
+  "plan": [
+    {
+      "task": "Production",
+      "model": "fit4function_lstm",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "Production",
+      "model": "tabm",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "Production",
+      "model": "am_tabm",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "Production",
+      "model": "am_residual",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "Production",
+      "model": "am_quadratic",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "fit4function_lstm",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "tabm",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "am_tabm",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "am_residual",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "am_quadratic",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "fit4function_lstm",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "tabm",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "am_tabm",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "am_residual",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "am_quadratic",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "fit4function_lstm",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "tabm",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "am_tabm",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "am_residual",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "am_quadratic",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "fit4function_lstm",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "tabm",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "am_tabm",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "am_residual",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "am_quadratic",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "fit4function_lstm",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "tabm",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "am_tabm",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "am_residual",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "am_quadratic",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "fit4function_lstm",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "tabm",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "am_tabm",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "am_residual",
+      "seed": 42,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "am_quadratic",
+      "seed": 42,
+      "reuse": null
+    }
+  ],
+  "total_cells": 150,
+  "parameters": {
+    "fit4function_lstm": 103061,
+    "tabm": 747936,
+    "am_tabm": 765286,
+    "am_residual": 765286,
+    "am_quadratic": 766310
+  },
+  "architecture": "One-hot 7x20 -> unchanged AMFusion -> channel-adaptive quadratic-residual TabM -> native32 mean regression; no spectrum.",
+  "training": {
+    "TabM": {
+      "max_epochs": 300,
+      "patience": 30,
+      "min_delta": 1e-05,
+      "batch": 256,
+      "core_lr": 0.002,
+      "module_lr": 0.001,
+      "weight_decay": 0.0003,
+      "clip": 1.0,
+      "scheduler": "ReduceLROnPlateau patience8 factor0.5",
+      "epoch0": true,
+      "seed_offset": 1000,
+      "per_member_MSE": true,
+      "selection": "float32 RMSE"
+    },
+    "LSTM": {
+      "hidden": [
+        140,
+        20
+      ],
+      "activation": "legacy hard_sigmoid gates",
+      "max_epochs": 300,
+      "patience": 30,
+      "min_delta": 1e-05,
+      "batch": 500,
+      "optimizer": "Adam",
+      "lr": 0.001,
+      "epsilon": 1e-07,
+      "scheduler": null,
+      "clip": null,
+      "epoch0": false,
+      "shuffle": "PCG64 seed+1000",
+      "leftover": "pad to500; zero-mask; divide by valid count",
+      "selection": "float64 original CSV targets, historical functional-task rule"
+    }
+  },
+  "label": "Use finite author log2-enrichment values unchanged; float32 training targets, float64 formal evaluation",
+  "independence": "Each task/model/seed independently initialized, no trained weight transfer; reuse only same task/seed/config.",
+  "test_policy": "No formal test metrics/predictions opened until all150 validation-selected checkpoints sealed. Five old functional splits have historical exposure. Production2 newly fixed split within already inspected public data, not prospective validation.",
+  "statistics": {
+    "scope": "Seed42 supplemental replication, requested after historical five-seed tests were known.",
+    "report": "All35 individual results and paired descriptive deltas; no SD, confidence interval or significance test from n=1. Do not replace or silently merge historical five-seed results."
+  },
+  "resources": {
+    "gpu": "one existing local GPU, serial",
+    "cpu_threads": 4,
+    "paid_compute": false,
+    "resumable_chunk_seconds": 1800,
+    "max_worker_wall_seconds": 2400,
+    "max_failed_attempts_per_job": 3
+  },
+  "environment": {
+    "python": "3.11.14 | packaged by Anaconda, Inc. | (main, Jun 17 2026, 19:47:47) [MSC v.1942 64 bit (AMD64)]",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "threads": 4,
+    "packages": {
+      "torch": "2.7.1+cu128",
+      "tabm": "0.0.3",
+      "numpy": "2.0.2",
+      "pandas": "2.3.2",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.6.1"
+    }
+  },
+  "code": {
+    "evaluate_and_analyze.py": "77ac9df02478317e7a67bff49bb339da967d09ed6514ad8dcb00ff9b3746fe95",
+    "prepare_seed42_supplement.py": "78d73241fc1e3638c3da3ef23943f75cb06448caedcffe2e0e4af70d322bc864",
+    "run_queue.py": "b8a5857e81526c786c789666c094f9850c9bdfe43dbddb8a90c529495e946281",
+    "worker.py": "b2269df6aba498ddf124dd467fa2e5bb5a729680ab3f26ba3a2bdb8f3886d71d",
+    "src\\common.py": "39c9ea1666fa0eba1e448a01a513669fa4b887f43567fee5263500de91073c4e",
+    "src\\fit4function.py": "b9b503c25e42a51bda9a1c8e8641346e7142290f8bf013894f9d74f51a2e8b7b",
+    "src\\model.py": "12f2dd809482609e5b02a166ab0d17144615b11424b53f61890e08652d84e49f",
+    "src\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "data": {
+    "data\\HepG2_bind\\development.csv": "a9e2238c1ed062801fa39c21ddcf49ccf11073e4a03e2d4c2a06683b9e456277",
+    "data\\HepG2_bind\\heldout_targets.csv": "bb7b64664b425a99906582b76a59a3137919997d1a68e0c1801fe1649911488a",
+    "data\\HepG2_bind\\split_manifest.csv": "096e91be75facfef8eb70aa1f1a44f27adf4240c22413e75c6af71ad4db817e0",
+    "data\\HepG2_bind\\test_inputs.csv": "b7ef2e27781a60dff3fa0e16d1e75efbede81bc1a488703a3ede44967af9de30",
+    "data\\HepG2_tr\\development.csv": "12819c7167627c7db733fc4d10c8b060fff226511d3e53e9560bbdde8ae3fdad",
+    "data\\HepG2_tr\\heldout_targets.csv": "13351106f0c83e0ff0d7c6d4fac3fed3dd3b6ceebce44ae33e2d2072480eb382",
+    "data\\HepG2_tr\\split_manifest.csv": "25d07607efb44eddb80646c527b89463092d26f55d5c50e127bdd42739a1d0fb",
+    "data\\HepG2_tr\\test_inputs.csv": "a49bb05d5a3fa4771013488106a35c6f6271908806c6b13303536c7367643e9c",
+    "data\\Liver\\development.csv": "319302446a525b1c536969f82953ac4b501582b8c1cc81e926130a33d6f27a17",
+    "data\\Liver\\heldout_targets.csv": "e8aa216add973d1acf571e65047d299ff6c613b04ddbf53cf9f5fde54693349c",
+    "data\\Liver\\split_manifest.csv": "b4048a3b7ea4d19fa1b86e884a37eee32cc432e7b1bb64ad4816abffba92bdbb",
+    "data\\Liver\\test_inputs.csv": "e3a57041a79983bd4b7ddeb30afc8e07c94445f236250795412d649f6259f052",
+    "data\\Production\\development.csv": "dbc364d913927f9246efaaa408f9f796d6b43507f8989353bf445d85cbb89927",
+    "data\\Production\\heldout_targets.csv": "6ee56720c7df29a31fcdf9eddcb04fbad926b8ad53c62bc3a53633609d19378c",
+    "data\\Production\\source.json": "4c11bf6bcf4fd07a48c21185afda4ab8210f0950ef499eee297a92b0019529a0",
+    "data\\Production\\test_inputs.csv": "35f526d19486f0333154a292b7a089a1d1e1993d69537e764362bb4cceabdd2b",
+    "data\\Production2\\development.csv": "e8c25f1123658d2c3a30b8148f737c374f0aa89938a4e7ddd34aabad2a9b7451",
+    "data\\Production2\\heldout_targets.csv": "4bad9e60c02f26221babb758f45832bdfc0696f40e22765b82cb2ca6959ab373",
+    "data\\Production2\\split_manifest.csv": "a6c5d3c579db66fcfb022c03de8fce9d8652c172c90868c04376c072b3a00472",
+    "data\\Production2\\test_inputs.csv": "a6158ed260d4b22495827d977b7e0e685234bd6084a7af684a1d32f1c982ceb2",
+    "data\\THLE_bind\\development.csv": "e89ee4dc08c060adc4965e24c86be2be1c493d164f205dc0317676de50ed7768",
+    "data\\THLE_bind\\heldout_targets.csv": "2a072f3e8845073a370f3124b0bc5e848ec4a10c48deecb25973de29ef414dfd",
+    "data\\THLE_bind\\split_manifest.csv": "4c2951279fd36d0d1d52e773606de910b54f4bd25cad6a468d0c007dfacd64e2",
+    "data\\THLE_bind\\test_inputs.csv": "059c4f0ae33d0f8f381531a6862fac9b3cb4dd2290508ca6eab56d320844be9a",
+    "data\\THLE_tr\\development.csv": "9a480e619f89d32e092ea1167747ea81bee5b548a6f1a313f67cae18161bff5d",
+    "data\\THLE_tr\\heldout_targets.csv": "7c2cec4f3da7cfd5a4bc66c92c6baff57647ae360c3839e2736ea2938296b8b8",
+    "data\\THLE_tr\\split_manifest.csv": "40ed15ade69dca4bb5b0b1d5893f2057feae9f6d1bb4f68b2b94a204381d08e9",
+    "data\\THLE_tr\\test_inputs.csv": "f2827a981f488727adfddad51525c8d212d1471da06b9912eadecf4c5197e01b"
+  },
+  "reused_checkpoints": {},
+  "parent_protocol_sha256": "1fd52dbc3b7404ce2e6d01c49abe0a72bf5de3cd865234216f6a4ff263d3871c",
+  "production_parent_protocol_sha256": "cdf27f6e602d3eb27117bdc15a2bb250cb3d6c3a3dfdfd7ce7f29b801679c6cc",
+  "reuse_audit": {
+    "decision": "No same-condition seed42 checkpoint found in formal frozen packages; earlier seed42 models are incompatible historical architectures/protocols."
+  },
+  "production_exception": "Keep original Production float32 validation selection for all models and original LSTM unmasked full500 batches; other six tasks retain historical float64 LSTM selection and masked last batch. Inference batching follows respective original task implementations."
+}

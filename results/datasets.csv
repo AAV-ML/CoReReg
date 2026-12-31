@@ -1,0 +1,8 @@
+task,n,train,validation,test,duplicate_AA,all_canonical7,all_finite,development_sha256,label_processing
+Production,59549,24000,5000,30549,0,True,True,10c18c1a758d3374dc8590f41b1828d142799f650e2b47837ddbdecf7987f19c,"log2(Production), Designed only"
+Production2,98568,78854,9856,9858,0,True,True,e8c25f1123658d2c3a30b8148f737c374f0aa89938a4e7ddd34aabad2a9b7451,finite official log2 label; no additional transformation
+HepG2_bind,76867,61493,7686,7688,0,True,True,a9e2238c1ed062801fa39c21ddcf49ccf11073e4a03e2d4c2a06683b9e456277,finite official log2 label; no additional transformation
+HepG2_tr,32924,26339,3292,3293,0,True,True,12819c7167627c7db733fc4d10c8b060fff226511d3e53e9560bbdde8ae3fdad,finite official log2 label; no additional transformation
+THLE_bind,91509,73207,9150,9152,0,True,True,e89ee4dc08c060adc4965e24c86be2be1c493d164f205dc0317676de50ed7768,finite official log2 label; no additional transformation
+THLE_tr,54096,43276,5409,5411,0,True,True,9a480e619f89d32e092ea1167747ea81bee5b548a6f1a313f67cae18161bff5d,finite official log2 label; no additional transformation
+Liver,98621,78896,9862,9863,0,True,True,319302446a525b1c536969f82953ac4b501582b8c1cc81e926130a33d6f27a17,finite official log2 label; no additional transformation

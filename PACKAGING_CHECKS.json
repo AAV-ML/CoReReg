@@ -1,0 +1,55 @@
+{
+  "python_syntax_files": 54,
+  "source_copies": 108,
+  "common_credential_patterns_found": 0,
+  "trained": false,
+  "uploaded": false,
+  "model_source_unchanged": true,
+  "unchanged_source_hashes_verified": true,
+  "cpu_structure_check": {
+    "status": "PASS",
+    "parameters": 766310,
+    "native_output_shape": [
+      2,
+      32
+    ],
+    "training": false
+  },
+  "split_counts_verified": {
+    "HepG2_bind": {
+      "train": 61493,
+      "test": 7688,
+      "validation": 7686
+    },
+    "HepG2_tr": {
+      "train": 26339,
+      "test": 3293,
+      "validation": 3292
+    },
+    "Liver": {
+      "train": 78896,
+      "test": 9863,
+      "validation": 9862
+    },
+    "Production": {
+      "test": 30549,
+      "train": 24000,
+      "validation": 5000
+    },
+    "Production2": {
+      "train": 78854,
+      "test": 9858,
+      "validation": 9856
+    },
+    "THLE_bind": {
+      "train": 73207,
+      "test": 9152,
+      "validation": 9150
+    },
+    "THLE_tr": {
+      "train": 43276,
+      "test": 5411,
+      "validation": 5409
+    }
+  }
+}

@@ -1,0 +1,650 @@
+[
+  {
+    "file": "archive/CoReReg_Fit4Function_Final/evaluate_and_analyze.py",
+    "source": "CoReReg_Fit4Function_Final/evaluate_and_analyze.py",
+    "sha256": "826d234c9b41f063a66948efe4f1a5497e5bff1b163018cdf3e39cac78c89a34",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Fit4Function_Final/prepare_and_register.py",
+    "source": "CoReReg_Fit4Function_Final/prepare_and_register.py",
+    "sha256": "4e4039e9ae2783ba8e8a886c9cb395a6247155a5b3f69560900fef7f4277c492",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Fit4Function_Final/run_queue.py",
+    "source": "CoReReg_Fit4Function_Final/run_queue.py",
+    "sha256": "4d135a5a552ab65c0b16a99e33eee664ecb7fb185f94f36370724434ce2637d4",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Fit4Function_Final/worker.py",
+    "source": "CoReReg_Fit4Function_Final/worker.py",
+    "sha256": "7a6bd6cac8c1e85bad3729d2ad4ca83fe433df37ae0697e029b531230a27c2d9",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Fit4Function_Final/src/common.py",
+    "source": "CoReReg_Fit4Function_Final/src/common.py",
+    "sha256": "0531e0cc8521fec958c90cdd4731069cf6e86ba9dd8dedce5454de586b6c88f1",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Fit4Function_Final/src/fit4function.py",
+    "source": "CoReReg_Fit4Function_Final/src/fit4function.py",
+    "sha256": "b9b503c25e42a51bda9a1c8e8641346e7142290f8bf013894f9d74f51a2e8b7b",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Fit4Function_Final/src/model.py",
+    "source": "CoReReg_Fit4Function_Final/src/model.py",
+    "sha256": "12f2dd809482609e5b02a166ab0d17144615b11424b53f61890e08652d84e49f",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Fit4Function_Final/src/__init__.py",
+    "source": "CoReReg_Fit4Function_Final/src/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Fit4Function_Final/protocol.json",
+    "source": "CoReReg_Fit4Function_Final/protocol.json",
+    "sha256": "1fd52dbc3b7404ce2e6d01c49abe0a72bf5de3cd865234216f6a4ff263d3871c",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Fit4Function_Final/FINAL_MODEL_CONFIG.json",
+    "source": "CoReReg_Fit4Function_Final/FINAL_MODEL_CONFIG.json",
+    "sha256": "7dff3e65c2356b625c3d762f368cd0857f7255a7bcc32e28a4bce0edd8836aa5",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Fit4Function_Final/registered_at.json",
+    "source": "CoReReg_Fit4Function_Final/registered_at.json",
+    "sha256": "bfdb6c1062e19a0f7f83ec3f8cfdf21ba012b7a2396781b820f6b3e4e8516bd0",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Fit4Function_Seed42/evaluate_and_analyze.py",
+    "source": "CoReReg_Fit4Function_Seed42/evaluate_and_analyze.py",
+    "sha256": "77ac9df02478317e7a67bff49bb339da967d09ed6514ad8dcb00ff9b3746fe95",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Fit4Function_Seed42/prepare_seed42_supplement.py",
+    "source": "CoReReg_Fit4Function_Seed42/prepare_seed42_supplement.py",
+    "sha256": "78d73241fc1e3638c3da3ef23943f75cb06448caedcffe2e0e4af70d322bc864",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Fit4Function_Seed42/run_queue.py",
+    "source": "CoReReg_Fit4Function_Seed42/run_queue.py",
+    "sha256": "b8a5857e81526c786c789666c094f9850c9bdfe43dbddb8a90c529495e946281",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Fit4Function_Seed42/worker.py",
+    "source": "CoReReg_Fit4Function_Seed42/worker.py",
+    "sha256": "b2269df6aba498ddf124dd467fa2e5bb5a729680ab3f26ba3a2bdb8f3886d71d",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Fit4Function_Seed42/src/common.py",
+    "source": "CoReReg_Fit4Function_Seed42/src/common.py",
+    "sha256": "39c9ea1666fa0eba1e448a01a513669fa4b887f43567fee5263500de91073c4e",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Fit4Function_Seed42/src/fit4function.py",
+    "source": "CoReReg_Fit4Function_Seed42/src/fit4function.py",
+    "sha256": "b9b503c25e42a51bda9a1c8e8641346e7142290f8bf013894f9d74f51a2e8b7b",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Fit4Function_Seed42/src/model.py",
+    "source": "CoReReg_Fit4Function_Seed42/src/model.py",
+    "sha256": "12f2dd809482609e5b02a166ab0d17144615b11424b53f61890e08652d84e49f",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Fit4Function_Seed42/src/__init__.py",
+    "source": "CoReReg_Fit4Function_Seed42/src/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Fit4Function_Seed42/protocol.json",
+    "source": "CoReReg_Fit4Function_Seed42/protocol.json",
+    "sha256": "fff5f70f98ac7c932507b1790e1acf712e51b8efc72bc479faf6581cdcc10fba",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Fit4Function_Seed42/registered_at.json",
+    "source": "CoReReg_Fit4Function_Seed42/registered_at.json",
+    "sha256": "610b861b9ec0f903a60b7552f5c824473c4a15ad4ff83ee1fd888d50fe616c0c",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/analyze_results.py",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/analyze_results.py",
+    "sha256": "d43069149fda6da363509479ec2ae1468c0b64d09e5745c4a0692398ccefcbc9",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/archive_history.py",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/archive_history.py",
+    "sha256": "ed6840316a9039c59119c19a1bed381ccb10e174df5f2efd10c05aa289b226fa",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/audit_history.py",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/audit_history.py",
+    "sha256": "43b7edd6643b1438e5a92b5136285b55f5cb1d21b1701edb8e2c50596d81767c",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/audit_independent_model.py",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/audit_independent_model.py",
+    "sha256": "6bfe36f180ec6370cd30ad6bb2112d7bbd17adf439381fe9f91db8b11a14cb0e",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/audit_package.py",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/audit_package.py",
+    "sha256": "768cc9d2f798ad23c423820b18b206fb6600ee9444ac2eacf886a43808730ac8",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/complete_package.py",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/complete_package.py",
+    "sha256": "3f0ccc90ebfc2c138d167bc2bd27126d6cfe6f495372c2b3cf94135a4afaf849",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/evaluate.py",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/evaluate.py",
+    "sha256": "4546ca995c75b68616abafa7ae1f18599170b9c0d671706e8007115f276ae884",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/finalize_report.py",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/finalize_report.py",
+    "sha256": "7eb2b17305f9324f2faae9f0a29326ce7eb1729fa48937dbf1eeed59f053d8d1",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/plot_results.py",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/plot_results.py",
+    "sha256": "aca041381a2541b9f3dac0cce0e9f4dd6ea3e7dbf6f136c631fc8543e6e5b93c",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/predict.py",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/predict.py",
+    "sha256": "f70406e73138e069da7e92675bdf7ee11ff99085cd85c2a2270b8532a4050b99",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/prepare.py",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/prepare.py",
+    "sha256": "11de8f05b57181d2b360b239766263120678750a94624d279782e70da042fd87",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/register.py",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/register.py",
+    "sha256": "663486ed1a60a07451ef9438b7419b9ea5d2a93bedf481aeaa70457bdf1c398f",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/reproduce_final.py",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/reproduce_final.py",
+    "sha256": "a65ea092b13ad2d17e8edf396dfa64a6811358b9a9f2f7f41cf3f2965a102b14",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/smoke_independent.py",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/smoke_independent.py",
+    "sha256": "f7971f0d1f713d526dbb0c9c5bd033a92ce68891dd2c9725852662fc3a989be3",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/train.py",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/train.py",
+    "sha256": "e1d523eb4b516dfc2d06cadba605b5b792333c4237597a24ddde5f28d1272dc6",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/src/baselines.py",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/src/baselines.py",
+    "sha256": "860edf3a0f9c7890855067083b8a413d45e141c58d94a222a4594f503a097f51",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/src/common.py",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/src/common.py",
+    "sha256": "4c242f9a269ac80c280705414371bcc59634045ac547f4d522b49080df5596c0",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/src/fit4function.py",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/src/fit4function.py",
+    "sha256": "b9b503c25e42a51bda9a1c8e8641346e7142290f8bf013894f9d74f51a2e8b7b",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/src/model.py",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/src/model.py",
+    "sha256": "12f2dd809482609e5b02a166ab0d17144615b11424b53f61890e08652d84e49f",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/src/__init__.py",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/src/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/protocol.json",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/protocol.json",
+    "sha256": "cdf27f6e602d3eb27117bdc15a2bb250cb3d6c3a3dfdfd7ce7f29b801679c6cc",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/FINAL_MODEL_CONFIG.json",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/FINAL_MODEL_CONFIG.json",
+    "sha256": "7dff3e65c2356b625c3d762f368cd0857f7255a7bcc32e28a4bce0edd8836aa5",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/registered_at.json",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/registered_at.json",
+    "sha256": "f8d2a5d6c35d92b4c94bfffc9e594c6ebfd73af10adef4d0ba62b8e6fffb0f33",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/initialization_audit.json",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/initialization_audit.json",
+    "sha256": "cc97b9bfe8f0db935aad97f00b02abb394303d44ea8de7bc32cb71a704eef86a",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/requirements.txt",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/requirements.txt",
+    "sha256": "acc1f9149d085ae0fb799338b04c18ab63043dfa70fb54893f9cf912aea2fcc3",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/evaluation_protocol.json",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/evaluation_protocol.json",
+    "sha256": "582f8699ff39fc65af501981f0960a9bf7ec38cb97220f84ab451a4e49a79259",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Project/paper_results/final_candidate_20261208/analysis_protocol.json",
+    "source": "CoReReg_Project/paper_results/final_candidate_20261208/analysis_protocol.json",
+    "sha256": "40fea495a51e4a02c62a798bc585dc0fd2e8b90b1f406af6056f702cc4274073",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/source/analyze.py",
+    "source": "CoReReg_Biological_Interpretation/source/analyze.py",
+    "sha256": "c35c82d9f6754f762b09ca44ebc16e1e1d3e80fa142d76df205c5429b45c25ee",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/source/finalize.py",
+    "source": "CoReReg_Biological_Interpretation/source/finalize.py",
+    "sha256": "b1d951ed5404e870d69ca3da4d7935a4d5e18ffabe7a92bc3077a767c917dbe9",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/source/frozen_model_reference.py",
+    "source": "CoReReg_Biological_Interpretation/source/frozen_model_reference.py",
+    "sha256": "12f2dd809482609e5b02a166ab0d17144615b11424b53f61890e08652d84e49f",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/source/report_figures.py",
+    "source": "CoReReg_Biological_Interpretation/source/report_figures.py",
+    "sha256": "318f83d55b14279690e5583db5b133fe8303a34e0b986bc97857e7dad33a008c",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/source/summarize.py",
+    "source": "CoReReg_Biological_Interpretation/source/summarize.py",
+    "sha256": "5825a8e0a58b274c6a93dcf00f7fffb4f11e3a648aafe94494133c3208c7c117",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/protocol/analysis_environment.json",
+    "source": "CoReReg_Biological_Interpretation/protocol/analysis_environment.json",
+    "sha256": "dc2c279b676325a68bf50459e36f742b41694f050c180b72b655cc73ed45f73a",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/protocol/analysis_protocol.json",
+    "source": "CoReReg_Biological_Interpretation/protocol/analysis_protocol.json",
+    "sha256": "510155e7fa7939121b1ac0d5af906edaa56d8532ba6e4d04a50f8de26fa90ddc",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/protocol/figure_export_checks.json",
+    "source": "CoReReg_Biological_Interpretation/protocol/figure_export_checks.json",
+    "sha256": "ef6c3ba6345f09c45b71336adca50bf995f3c13bacb39106b20a7c6bcaf90405",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/protocol/HepG2_bind_sampling.json",
+    "source": "CoReReg_Biological_Interpretation/protocol/HepG2_bind_sampling.json",
+    "sha256": "ba2a30f2241344d3e1c38ca138d634d1ac52fc88f02f274f00a9a65ed9184d75",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/protocol/HepG2_bind_selected_pairs.json",
+    "source": "CoReReg_Biological_Interpretation/protocol/HepG2_bind_selected_pairs.json",
+    "sha256": "73245317ae0bb16534e672dcbf263f5bb33370e2bc3edde3cdf36ebbec74375f",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/protocol/HepG2_tr_sampling.json",
+    "source": "CoReReg_Biological_Interpretation/protocol/HepG2_tr_sampling.json",
+    "sha256": "7e99c4410a40ee49b7feb263d1b446122dd760918dfb66db30374f96890ed69a",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/protocol/HepG2_tr_selected_pairs.json",
+    "source": "CoReReg_Biological_Interpretation/protocol/HepG2_tr_selected_pairs.json",
+    "sha256": "a00e08b3ec7431276ff3c2181121f48dcc370f00172102d47a9b20ceabaedef6",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/protocol/Liver_sampling.json",
+    "source": "CoReReg_Biological_Interpretation/protocol/Liver_sampling.json",
+    "sha256": "3615842bea946292abc15feea4920e08f0ef3ec70b4507774faa37561920481c",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/protocol/Liver_selected_pairs.json",
+    "source": "CoReReg_Biological_Interpretation/protocol/Liver_selected_pairs.json",
+    "sha256": "0237b95269b5fcf096132b00ce2402a6c1c8e7a898915d5f93d063d3707cc039",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/protocol/Production2_sampling.json",
+    "source": "CoReReg_Biological_Interpretation/protocol/Production2_sampling.json",
+    "sha256": "e73d4780b909200342e1736853ab70494c411c795daedc4cdd88051ea0076406",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/protocol/Production2_selected_pairs.json",
+    "source": "CoReReg_Biological_Interpretation/protocol/Production2_selected_pairs.json",
+    "sha256": "bf4973427ffae28893a6dcf1e261a2341a6491e634dd5f18162704c87180c268",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/protocol/Production_sampling.json",
+    "source": "CoReReg_Biological_Interpretation/protocol/Production_sampling.json",
+    "sha256": "b21a237f6105f7a96955d79b8f01dda1cc941a07e72910b08b5819699f3707eb",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/protocol/Production_selected_pairs.json",
+    "source": "CoReReg_Biological_Interpretation/protocol/Production_selected_pairs.json",
+    "sha256": "07ef821bc57c4217e7fc025606102aeebdbecb3b3f3349705dfd19aac666130c",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/protocol/THLE_bind_sampling.json",
+    "source": "CoReReg_Biological_Interpretation/protocol/THLE_bind_sampling.json",
+    "sha256": "b738bde632234837825cb3c4bd8d79f16260e5d684e54b49714ed6cb875fef93",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/protocol/THLE_bind_selected_pairs.json",
+    "source": "CoReReg_Biological_Interpretation/protocol/THLE_bind_selected_pairs.json",
+    "sha256": "1838098d701a96ea550cccf9c589d15ada8e9668ec99ef57e0986ad4e0134abe",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/protocol/THLE_tr_sampling.json",
+    "source": "CoReReg_Biological_Interpretation/protocol/THLE_tr_sampling.json",
+    "sha256": "ae472d62623ecc4b775c42c125623a04022d73f75459f99de44f012d6e147c96",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Interpretation/protocol/THLE_tr_selected_pairs.json",
+    "source": "CoReReg_Biological_Interpretation/protocol/THLE_tr_selected_pairs.json",
+    "sha256": "70c6cc3c7122a500ae81c8dc107384dabff64af6cb9ee5746c2e6abb317ade37",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/source/analyze.py",
+    "source": "CoReReg_Biological_Test_Confirmation/source/analyze.py",
+    "sha256": "d9fb6aeae11ba6cbe82d871fe37d36d80b7ac071d2f20b9a3eaf513c50036e5c",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/source/compare.py",
+    "source": "CoReReg_Biological_Test_Confirmation/source/compare.py",
+    "sha256": "5954152601199446311d86b3fd0ba0bcfcfaaba8cca2537c80fcbbb4a88afd4c",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/source/frozen_model_reference.py",
+    "source": "CoReReg_Biological_Test_Confirmation/source/frozen_model_reference.py",
+    "sha256": "12f2dd809482609e5b02a166ab0d17144615b11424b53f61890e08652d84e49f",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/source/package.py",
+    "source": "CoReReg_Biological_Test_Confirmation/source/package.py",
+    "sha256": "c7b7d769bc691163b60080184d08fb147891adaf95efa36af7efc04bc0dd4dd0",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/source/setup_provenance.py",
+    "source": "CoReReg_Biological_Test_Confirmation/source/setup_provenance.py",
+    "sha256": "21e7fd4e19423ff1b024b6a5f14cb303f14595aeb7c9feb6b5eae5868cf5ad0b",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/source/summarize.py",
+    "source": "CoReReg_Biological_Test_Confirmation/source/summarize.py",
+    "sha256": "ca064c73fc9c1b5a74bec7b1380fb34f22aee1a12ebf0be2b12920a16677f647",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/analysis_protocol.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/analysis_protocol.json",
+    "sha256": "dc6c7a6f06b9c0ae72585d140d84b96c23bbedbdefd355ea545888b48bb69191",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/environment.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/environment.json",
+    "sha256": "e093549b4f784e366cac2f1d5a9794d224ad6690d6195887edf44795af6cd345",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/export_checks.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/export_checks.json",
+    "sha256": "b8c1913e80c1d90a9c98b9dc0088bf0337ef7ae0d241bab54947f36b8eb40d65",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/HepG2_bind_data.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/HepG2_bind_data.json",
+    "sha256": "52f045489465689f954e532033bf3e665782832b266a981a52bcc5945cd1d90c",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/HepG2_bind_sampling.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/HepG2_bind_sampling.json",
+    "sha256": "8a77f9d11ff5c5b42dfa15b11084d6f67f316ea45e5d9aa8f8077dd2133fa336",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/HepG2_bind_selected_pairs.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/HepG2_bind_selected_pairs.json",
+    "sha256": "010bbbaa4279dd3f15c0913f8987cfdab0c15db62040da1302108259df9c89e8",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/HepG2_tr_data.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/HepG2_tr_data.json",
+    "sha256": "cf35f47167349a7fa0b30dbda8d1001448ec544b819763b570903791bbc6daeb",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/HepG2_tr_sampling.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/HepG2_tr_sampling.json",
+    "sha256": "5067dd43359ebcd53efe63bfa7d8fd38bcb0d7ec28f775931af96a0c5d4e16f6",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/HepG2_tr_selected_pairs.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/HepG2_tr_selected_pairs.json",
+    "sha256": "6e4b73055ebad47c833cb030bce6d8d89d217b7e366f35a672489dfd8a4705e3",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/Liver_data.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/Liver_data.json",
+    "sha256": "f5c573a1ea1ac87c762aa9a2f312bb0cc608706e785a38060beaef57587ec27b",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/Liver_sampling.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/Liver_sampling.json",
+    "sha256": "a10fe1d5aeef8b02d8d210da4f6033476e04811a106be2f463dfac2bd4e16871",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/Liver_selected_pairs.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/Liver_selected_pairs.json",
+    "sha256": "625fc446af1ede00a764f43d216e82b1218bb1d60038ac74f24da31bcdc9bcb1",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/pre_test_freeze.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/pre_test_freeze.json",
+    "sha256": "ba2832a4cb8c30875b36eea71e4c4da621bbcdb5f4498cf2f4608f04f0dd20c5",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/Production2_data.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/Production2_data.json",
+    "sha256": "286e9286c1b02e478cb113129f7bd8f843d413bb97ce642ad30855b4a9e8a519",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/Production2_sampling.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/Production2_sampling.json",
+    "sha256": "38bcc45fe8c455334c03aefa781c0fa547fd3abbd8cf8cfe1473185c8ea28b59",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/Production2_selected_pairs.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/Production2_selected_pairs.json",
+    "sha256": "dd5251a9527db141339cb17b2cfd33b9d3ce1a0eabe5ef1c53439843d0b080cd",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/Production_data.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/Production_data.json",
+    "sha256": "e005a5310beb4f71b7ac081b7d07a006126cb906e7b98f541525e297de228338",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/Production_sampling.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/Production_sampling.json",
+    "sha256": "91a60def82e2825f91a370a8c809c0ed19bfdaa8fd23d9a82b8eb458a5f1b4f9",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/Production_selected_pairs.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/Production_selected_pairs.json",
+    "sha256": "9fc41ad6f86064145519075a9911657ea7428e64c78ca6e71fb6b107559bd6b0",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/THLE_bind_data.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/THLE_bind_data.json",
+    "sha256": "2e78fb87247dcab1ae8c46fcaccd907b293e02d18a46b4de50013010c5272e2f",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/THLE_bind_sampling.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/THLE_bind_sampling.json",
+    "sha256": "a6908a873e5173156d2e03dc7821195240a0bb8845aadcd97cccb11e0992ae0c",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/THLE_bind_selected_pairs.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/THLE_bind_selected_pairs.json",
+    "sha256": "2d413cd4dc50be76f5de1d754ee08a6473e9c41f63baae1995cbd4b4bf73a554",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/THLE_tr_data.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/THLE_tr_data.json",
+    "sha256": "527b2c574780dc6d15c4052e3e3431c651c76fd5f3ee5520d767d5a7b123718d",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/THLE_tr_sampling.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/THLE_tr_sampling.json",
+    "sha256": "2ea3b61dc4d3e9b2129ebd41b13a4f6eccc21c62530781df3ff5cd9e2584d956",
+    "mode": "unchanged"
+  },
+  {
+    "file": "archive/CoReReg_Biological_Test_Confirmation/protocol/THLE_tr_selected_pairs.json",
+    "source": "CoReReg_Biological_Test_Confirmation/protocol/THLE_tr_selected_pairs.json",
+    "sha256": "551a527f2d8ebffe69e2ce7ca0aa545d939c132110a8c8f5d9863bfde84cec83",
+    "mode": "unchanged"
+  },
+  {
+    "file": "coreg/model.py",
+    "source": "CoReReg_Fit4Function_Final/src/model.py",
+    "sha256": "12f2dd809482609e5b02a166ab0d17144615b11424b53f61890e08652d84e49f",
+    "mode": "unchanged"
+  },
+  {
+    "file": "coreg/fit4function.py",
+    "source": "CoReReg_Fit4Function_Final/src/fit4function.py",
+    "sha256": "b9b503c25e42a51bda9a1c8e8641346e7142290f8bf013894f9d74f51a2e8b7b",
+    "mode": "unchanged"
+  },
+  {
+    "file": "third_party/tabm_0.0.3/LICENSE",
+    "source": "CoReReg_Paper_Materials/01_model_code/third_party_reference/tabm_0.0.3/LICENSE",
+    "sha256": "24330ebf083bc17c1db833b0109ef6ffc9019449330e9e4ec9797c061185c7a6",
+    "mode": "unchanged"
+  },
+  {
+    "file": "third_party/tabm_0.0.3/METADATA",
+    "source": "CoReReg_Paper_Materials/01_model_code/third_party_reference/tabm_0.0.3/METADATA",
+    "sha256": "8ba47470a46f218abf2e23aa77d469285ee5b35849c29fb213850d44a4b3d556",
+    "mode": "unchanged"
+  },
+  {
+    "file": "third_party/tabm_0.0.3/tabm.py",
+    "source": "CoReReg_Paper_Materials/01_model_code/third_party_reference/tabm_0.0.3/tabm.py",
+    "sha256": "fc654af6a16bac53d893a8265c79d7af4ebddcb95ad0d600cc6b6bc6b7317ade",
+    "mode": "unchanged"
+  },
+  {
+    "file": "data/SOURCE_NOTES.md",
+    "source": "CoReReg_Fit4Function_Data_Audit/01_sources/SOURCE_NOTES.md",
+    "sha256": "6c4533a7181be0f2489448a3758bf7ece39e80d844d4c1b2bb9993826241da73",
+    "mode": "unchanged"
+  },
+  {
+    "file": "data/source_verification.json",
+    "source": "CoReReg_Fit4Function_Data_Audit/01_sources/source_verification.json",
+    "sha256": "e90d71865b73823de03b2c2b2fb45e1d11945b61b2cb0eb0daa37734bddecb85",
+    "mode": "unchanged"
+  }
+]

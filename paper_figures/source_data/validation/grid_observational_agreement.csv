@@ -1,0 +1,15 @@
+﻿task,position_i,position_j,n_pairs_support20,model_vs_observational_excess_rho,sign_agreement_fraction,n_backgrounds,n_seeds,n_total_combinations,note
+Production,3,4,15,0.10357142857142855,0.6666666666666666,128,5,400,observational excess retains confounding by other positions; exploratory grid selected on interaction score
+Production,4,5,11,-0.30000000000000004,0.36363636363636365,128,5,400,observational excess retains confounding by other positions; exploratory grid selected on interaction score
+Production2,2,3,267,0.2055167265808324,0.5805243445692884,128,5,400,observational excess retains confounding by other positions; exploratory grid selected on interaction score
+Production2,4,7,267,0.33952985768126503,0.5543071161048689,128,5,400,observational excess retains confounding by other positions; exploratory grid selected on interaction score
+HepG2_bind,4,7,185,0.12964254577157805,0.5513513513513514,128,5,400,observational excess retains confounding by other positions; exploratory grid selected on interaction score
+HepG2_bind,5,7,181,0.22257098334446399,0.6022099447513812,128,5,400,observational excess retains confounding by other positions; exploratory grid selected on interaction score
+HepG2_tr,2,3,31,0.2266129032258065,0.6129032258064516,128,5,400,observational excess retains confounding by other positions; exploratory grid selected on interaction score
+HepG2_tr,1,2,20,0.6240601503759398,0.65,128,5,400,observational excess retains confounding by other positions; exploratory grid selected on interaction score
+THLE_bind,5,7,254,0.35939160825078215,0.6496062992125984,128,5,400,observational excess retains confounding by other positions; exploratory grid selected on interaction score
+THLE_bind,4,5,258,0.15861490198654254,0.5542635658914729,128,5,400,observational excess retains confounding by other positions; exploratory grid selected on interaction score
+THLE_tr,3,4,113,0.17639230820413868,0.5486725663716814,128,5,400,observational excess retains confounding by other positions; exploratory grid selected on interaction score
+THLE_tr,2,4,103,0.13760268857356237,0.5339805825242718,128,5,400,observational excess retains confounding by other positions; exploratory grid selected on interaction score
+Liver,3,4,255,0.523950613710051,0.7372549019607844,128,5,400,observational excess retains confounding by other positions; exploratory grid selected on interaction score
+Liver,2,3,270,0.4724957361097774,0.6777777777777778,128,5,400,observational excess retains confounding by other positions; exploratory grid selected on interaction score

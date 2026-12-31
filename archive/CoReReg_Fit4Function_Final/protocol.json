@@ -1,0 +1,1067 @@
+{
+  "date": "2026-12-12",
+  "candidate": "am_quadratic",
+  "tasks": [
+    "Production2",
+    "HepG2_bind",
+    "HepG2_tr",
+    "THLE_bind",
+    "THLE_tr",
+    "Liver"
+  ],
+  "models": [
+    "fit4function_lstm",
+    "tabm",
+    "am_tabm",
+    "am_residual",
+    "am_quadratic"
+  ],
+  "seeds": [
+    17,
+    43,
+    44,
+    45,
+    46
+  ],
+  "plan": [
+    {
+      "task": "Production2",
+      "model": "fit4function_lstm",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "fit4function_lstm",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "fit4function_lstm",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "fit4function_lstm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "fit4function_lstm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "tabm",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "tabm",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "tabm",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "tabm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "tabm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "am_tabm",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "am_tabm",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "am_tabm",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "am_tabm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "am_tabm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "am_residual",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "am_residual",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "am_residual",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "am_residual",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "am_residual",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "am_quadratic",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "am_quadratic",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "am_quadratic",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "am_quadratic",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "Production2",
+      "model": "am_quadratic",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "fit4function_lstm",
+      "seed": 17,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\fit4function_811_s17_20261113\\HepG2_bind\\lstm\\s17"
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "fit4function_lstm",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "fit4function_lstm",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "fit4function_lstm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "fit4function_lstm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "tabm",
+      "seed": 17,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\HepG2_bind\\tabm\\s17"
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "tabm",
+      "seed": 43,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\HepG2_bind\\tabm\\s43"
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "tabm",
+      "seed": 44,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\HepG2_bind\\tabm\\s44"
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "tabm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "tabm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "am_tabm",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "am_tabm",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "am_tabm",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "am_tabm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "am_tabm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "am_residual",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "am_residual",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "am_residual",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "am_residual",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "am_residual",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "am_quadratic",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "am_quadratic",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "am_quadratic",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "am_quadratic",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_bind",
+      "model": "am_quadratic",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "fit4function_lstm",
+      "seed": 17,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\fit4function_811_s17_20261113\\HepG2_tr\\lstm\\s17"
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "fit4function_lstm",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "fit4function_lstm",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "fit4function_lstm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "fit4function_lstm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "tabm",
+      "seed": 17,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\HepG2_tr\\tabm\\s17"
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "tabm",
+      "seed": 43,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\HepG2_tr\\tabm\\s43"
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "tabm",
+      "seed": 44,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\HepG2_tr\\tabm\\s44"
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "tabm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "tabm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "am_tabm",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "am_tabm",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "am_tabm",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "am_tabm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "am_tabm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "am_residual",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "am_residual",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "am_residual",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "am_residual",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "am_residual",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "am_quadratic",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "am_quadratic",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "am_quadratic",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "am_quadratic",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "HepG2_tr",
+      "model": "am_quadratic",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "fit4function_lstm",
+      "seed": 17,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\fit4function_811_s17_20261113\\THLE_bind\\lstm\\s17"
+    },
+    {
+      "task": "THLE_bind",
+      "model": "fit4function_lstm",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "fit4function_lstm",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "fit4function_lstm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "fit4function_lstm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "tabm",
+      "seed": 17,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\THLE_bind\\tabm\\s17"
+    },
+    {
+      "task": "THLE_bind",
+      "model": "tabm",
+      "seed": 43,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\THLE_bind\\tabm\\s43"
+    },
+    {
+      "task": "THLE_bind",
+      "model": "tabm",
+      "seed": 44,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\THLE_bind\\tabm\\s44"
+    },
+    {
+      "task": "THLE_bind",
+      "model": "tabm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "tabm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "am_tabm",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "am_tabm",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "am_tabm",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "am_tabm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "am_tabm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "am_residual",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "am_residual",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "am_residual",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "am_residual",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "am_residual",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "am_quadratic",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "am_quadratic",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "am_quadratic",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "am_quadratic",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "THLE_bind",
+      "model": "am_quadratic",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "fit4function_lstm",
+      "seed": 17,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\fit4function_811_s17_20261113\\THLE_tr\\lstm\\s17"
+    },
+    {
+      "task": "THLE_tr",
+      "model": "fit4function_lstm",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "fit4function_lstm",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "fit4function_lstm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "fit4function_lstm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "tabm",
+      "seed": 17,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\THLE_tr\\tabm\\s17"
+    },
+    {
+      "task": "THLE_tr",
+      "model": "tabm",
+      "seed": 43,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\THLE_tr\\tabm\\s43"
+    },
+    {
+      "task": "THLE_tr",
+      "model": "tabm",
+      "seed": 44,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\THLE_tr\\tabm\\s44"
+    },
+    {
+      "task": "THLE_tr",
+      "model": "tabm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "tabm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "am_tabm",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "am_tabm",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "am_tabm",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "am_tabm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "am_tabm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "am_residual",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "am_residual",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "am_residual",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "am_residual",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "am_residual",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "am_quadratic",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "am_quadratic",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "am_quadratic",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "am_quadratic",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "THLE_tr",
+      "model": "am_quadratic",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "fit4function_lstm",
+      "seed": 17,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\fit4function_811_s17_20261113\\Liver\\lstm\\s17"
+    },
+    {
+      "task": "Liver",
+      "model": "fit4function_lstm",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "fit4function_lstm",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "fit4function_lstm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "fit4function_lstm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "tabm",
+      "seed": 17,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\Liver\\tabm\\s17"
+    },
+    {
+      "task": "Liver",
+      "model": "tabm",
+      "seed": 43,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\Liver\\tabm\\s43"
+    },
+    {
+      "task": "Liver",
+      "model": "tabm",
+      "seed": 44,
+      "reuse": "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\Liver\\tabm\\s44"
+    },
+    {
+      "task": "Liver",
+      "model": "tabm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "tabm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "am_tabm",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "am_tabm",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "am_tabm",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "am_tabm",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "am_tabm",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "am_residual",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "am_residual",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "am_residual",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "am_residual",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "am_residual",
+      "seed": 46,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "am_quadratic",
+      "seed": 17,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "am_quadratic",
+      "seed": 43,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "am_quadratic",
+      "seed": 44,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "am_quadratic",
+      "seed": 45,
+      "reuse": null
+    },
+    {
+      "task": "Liver",
+      "model": "am_quadratic",
+      "seed": 46,
+      "reuse": null
+    }
+  ],
+  "total_cells": 150,
+  "parameters": {
+    "fit4function_lstm": 103061,
+    "tabm": 747936,
+    "am_tabm": 765286,
+    "am_residual": 765286,
+    "am_quadratic": 766310
+  },
+  "architecture": "One-hot 7x20 -> unchanged AMFusion -> channel-adaptive quadratic-residual TabM -> native32 mean regression; no spectrum.",
+  "training": {
+    "TabM": {
+      "max_epochs": 300,
+      "patience": 30,
+      "min_delta": 1e-05,
+      "batch": 256,
+      "core_lr": 0.002,
+      "module_lr": 0.001,
+      "weight_decay": 0.0003,
+      "clip": 1.0,
+      "scheduler": "ReduceLROnPlateau patience8 factor0.5",
+      "epoch0": true,
+      "seed_offset": 1000,
+      "per_member_MSE": true,
+      "selection": "float32 RMSE"
+    },
+    "LSTM": {
+      "hidden": [
+        140,
+        20
+      ],
+      "activation": "legacy hard_sigmoid gates",
+      "max_epochs": 300,
+      "patience": 30,
+      "min_delta": 1e-05,
+      "batch": 500,
+      "optimizer": "Adam",
+      "lr": 0.001,
+      "epsilon": 1e-07,
+      "scheduler": null,
+      "clip": null,
+      "epoch0": false,
+      "shuffle": "PCG64 seed+1000",
+      "leftover": "pad to500; zero-mask; divide by valid count",
+      "selection": "float64 original CSV targets, historical functional-task rule"
+    }
+  },
+  "label": "Use finite author log2-enrichment values unchanged; float32 training targets, float64 formal evaluation",
+  "independence": "Each task/model/seed independently initialized, no trained weight transfer; reuse only same task/seed/config.",
+  "test_policy": "No formal test metrics/predictions opened until all150 validation-selected checkpoints sealed. Five old functional splits have historical exposure. Production2 newly fixed split within already inspected public data, not prospective validation.",
+  "statistics": {
+    "primary": "paired seed RMSE improvement of final versus each of4 baselines,6 tasks:24 comparisons",
+    "secondary": "same comparisons for MAE,R2,Pearson,Spearman:96 comparisons",
+    "direction": "positive means final better: baseline-final for errors, final-baseline for R2/correlations",
+    "summary": "five training seeds, mean/sample SD ddof1; one fixed split per task",
+    "CI": "two-sided unadjusted95% paired Student t CI df4; normal iid seed-difference assumption; describes optimization variation conditional on split",
+    "tests": "two-sided paired t and exhaustive32 sign-flip permutations of paired seed deltas; exchangeable independent symmetric signs under null; exact two-sided p minimum.0625 for n5",
+    "multiplicity": "Holm separately within primary24 and secondary96 families, for each test type; no pooling across dependent phenotypes",
+    "limitations": "Five seeds are not five independent biological datasets; no population-level uncertainty or unsupported significance claims"
+  },
+  "resources": {
+    "gpu": "one existing local GPU, serial",
+    "cpu_threads": 4,
+    "paid_compute": false,
+    "resumable_chunk_seconds": 1800,
+    "max_worker_wall_seconds": 2400,
+    "max_failed_attempts_per_job": 3
+  },
+  "environment": {
+    "python": "3.11.14 | packaged by Anaconda, Inc. | (main, Jun 17 2026, 19:47:47) [MSC v.1942 64 bit (AMD64)]",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "threads": 4,
+    "packages": {
+      "torch": "2.7.1+cu128",
+      "tabm": "0.0.3",
+      "numpy": "2.0.2",
+      "pandas": "2.3.2",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.6.1"
+    }
+  },
+  "reuse_audit_sha256": "ac61ea87bf6d80c8f628517b2c3ad35ceabf231b872faa576a949d9c55f6a8c5",
+  "code": {
+    "evaluate_and_analyze.py": "826d234c9b41f063a66948efe4f1a5497e5bff1b163018cdf3e39cac78c89a34",
+    "prepare_and_register.py": "4e4039e9ae2783ba8e8a886c9cb395a6247155a5b3f69560900fef7f4277c492",
+    "run_queue.py": "4d135a5a552ab65c0b16a99e33eee664ecb7fb185f94f36370724434ce2637d4",
+    "src\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src\\common.py": "0531e0cc8521fec958c90cdd4731069cf6e86ba9dd8dedce5454de586b6c88f1",
+    "src\\fit4function.py": "b9b503c25e42a51bda9a1c8e8641346e7142290f8bf013894f9d74f51a2e8b7b",
+    "src\\model.py": "12f2dd809482609e5b02a166ab0d17144615b11424b53f61890e08652d84e49f",
+    "worker.py": "7a6bd6cac8c1e85bad3729d2ad4ca83fe433df37ae0697e029b531230a27c2d9"
+  },
+  "data": {
+    "data\\HepG2_bind\\development.csv": "a9e2238c1ed062801fa39c21ddcf49ccf11073e4a03e2d4c2a06683b9e456277",
+    "data\\HepG2_bind\\heldout_targets.csv": "bb7b64664b425a99906582b76a59a3137919997d1a68e0c1801fe1649911488a",
+    "data\\HepG2_bind\\split_manifest.csv": "096e91be75facfef8eb70aa1f1a44f27adf4240c22413e75c6af71ad4db817e0",
+    "data\\HepG2_bind\\test_inputs.csv": "b7ef2e27781a60dff3fa0e16d1e75efbede81bc1a488703a3ede44967af9de30",
+    "data\\HepG2_tr\\development.csv": "12819c7167627c7db733fc4d10c8b060fff226511d3e53e9560bbdde8ae3fdad",
+    "data\\HepG2_tr\\heldout_targets.csv": "13351106f0c83e0ff0d7c6d4fac3fed3dd3b6ceebce44ae33e2d2072480eb382",
+    "data\\HepG2_tr\\split_manifest.csv": "25d07607efb44eddb80646c527b89463092d26f55d5c50e127bdd42739a1d0fb",
+    "data\\HepG2_tr\\test_inputs.csv": "a49bb05d5a3fa4771013488106a35c6f6271908806c6b13303536c7367643e9c",
+    "data\\Liver\\development.csv": "319302446a525b1c536969f82953ac4b501582b8c1cc81e926130a33d6f27a17",
+    "data\\Liver\\heldout_targets.csv": "e8aa216add973d1acf571e65047d299ff6c613b04ddbf53cf9f5fde54693349c",
+    "data\\Liver\\split_manifest.csv": "b4048a3b7ea4d19fa1b86e884a37eee32cc432e7b1bb64ad4816abffba92bdbb",
+    "data\\Liver\\test_inputs.csv": "e3a57041a79983bd4b7ddeb30afc8e07c94445f236250795412d649f6259f052",
+    "data\\Production2\\development.csv": "e8c25f1123658d2c3a30b8148f737c374f0aa89938a4e7ddd34aabad2a9b7451",
+    "data\\Production2\\heldout_targets.csv": "4bad9e60c02f26221babb758f45832bdfc0696f40e22765b82cb2ca6959ab373",
+    "data\\Production2\\split_manifest.csv": "a6c5d3c579db66fcfb022c03de8fce9d8652c172c90868c04376c072b3a00472",
+    "data\\Production2\\test_inputs.csv": "a6158ed260d4b22495827d977b7e0e685234bd6084a7af684a1d32f1c982ceb2",
+    "data\\THLE_bind\\development.csv": "e89ee4dc08c060adc4965e24c86be2be1c493d164f205dc0317676de50ed7768",
+    "data\\THLE_bind\\heldout_targets.csv": "2a072f3e8845073a370f3124b0bc5e848ec4a10c48deecb25973de29ef414dfd",
+    "data\\THLE_bind\\split_manifest.csv": "4c2951279fd36d0d1d52e773606de910b54f4bd25cad6a468d0c007dfacd64e2",
+    "data\\THLE_bind\\test_inputs.csv": "059c4f0ae33d0f8f381531a6862fac9b3cb4dd2290508ca6eab56d320844be9a",
+    "data\\THLE_tr\\development.csv": "9a480e619f89d32e092ea1167747ea81bee5b548a6f1a313f67cae18161bff5d",
+    "data\\THLE_tr\\heldout_targets.csv": "7c2cec4f3da7cfd5a4bc66c92c6baff57647ae360c3839e2736ea2938296b8b8",
+    "data\\THLE_tr\\split_manifest.csv": "40ed15ade69dca4bb5b0b1d5893f2057feae9f6d1bb4f68b2b94a204381d08e9",
+    "data\\THLE_tr\\test_inputs.csv": "f2827a981f488727adfddad51525c8d212d1471da06b9912eadecf4c5197e01b"
+  },
+  "reused_checkpoints": {
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\HepG2_bind\\tabm\\s17\\best.pt": "3a338a3227816831dd88c6bc73febc315433b37ba3fac09fd91aa23fcac05f1b",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\HepG2_bind\\tabm\\s43\\best.pt": "918632183bb3968ade2df54631c0d6f670648c9ececcbac24f8570cafb641a93",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\HepG2_bind\\tabm\\s44\\best.pt": "cdd829726356a13a54c4201cff64e04b99362240b5376ffe53deeb574c663120",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\fit4function_811_s17_20261113\\HepG2_bind\\lstm\\s17\\best.pt": "5c3d103858bd08cb6388fb10fefb8ed7c34d8ca108c7f8a79896edfad77487a4",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\HepG2_tr\\tabm\\s17\\best.pt": "54bf3ddcf2f763bcb53ed790c8b581a1183483679091e75d3cbc938fd912c7f8",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\HepG2_tr\\tabm\\s43\\best.pt": "312676b8b8c88fc7ede13c03baae081c2557d65d71411078f40a40c4a9a88cd2",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\HepG2_tr\\tabm\\s44\\best.pt": "81f26e4a0767d3608ccd3a549b01a69c37d81ca1379a727f31d103616993db23",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\fit4function_811_s17_20261113\\HepG2_tr\\lstm\\s17\\best.pt": "27c14a5c6cf7a5621103f4e86e0e2858d78f8042698a943a327028288f6d3b2e",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\THLE_bind\\tabm\\s17\\best.pt": "2a5737653dba45550b8ca23fb68b172264c891d102b54f5d5b0f4552cc822613",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\THLE_bind\\tabm\\s43\\best.pt": "d0b200ee9522d49e0f235b5f21de98d5ffee3a017d03a8d7961afa7d755157b9",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\THLE_bind\\tabm\\s44\\best.pt": "f4e418b26bd4b9cc7657659772556a0040eb23d8bfd3a6652f16b23e8205808a",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\fit4function_811_s17_20261113\\THLE_bind\\lstm\\s17\\best.pt": "b3606b4164e972c324b33c5166254f17ba8a61f2d37e7e73f5acb0d53678fab0",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\THLE_tr\\tabm\\s17\\best.pt": "5f3dc08ec9a55d67f8e1268c9cbca698e3773466a8a22eb9406bb7deb03fb6e3",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\THLE_tr\\tabm\\s43\\best.pt": "e78707397ebd6e0466a09d0281375e199232b71126340d7d1340ae8053abe355",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\THLE_tr\\tabm\\s44\\best.pt": "a272496f5016a0c38d5725ff1b77216b9c3c6a0a03089db4100de0e53716e427",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\fit4function_811_s17_20261113\\THLE_tr\\lstm\\s17\\best.pt": "534f02bf073af30fb9b3a9fc754f1b602697a24deb2965d4e4754857c0bbb295",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\Liver\\tabm\\s17\\best.pt": "c112e96078682d9c21835ac6688b2a5ec53b7d0bfe2b9bdb9c655a9717513d83",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\Liver\\tabm\\s43\\best.pt": "ec28359c388be905344928cf6e131221b0a2dbe2923d86c82a1fc2fda078eb32",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\spectral_external5_20261201\\runs\\Liver\\tabm\\s44\\best.pt": "54b311dd2be16608ba8e775119aaa942544d0b0c7ca948b25e04bfa6dda0c46f",
+    "D:\\PythonProject\\Net\\CoReReg_Project\\experiments\\fit4function_811_s17_20261113\\Liver\\lstm\\s17\\best.pt": "101930d2f6fe6cd24ac035c59d716b646d9ea7f1f4ab3eb39780d83f64bee450"
+  }
+}

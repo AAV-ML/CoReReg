@@ -1,0 +1,36 @@
+{
+  "model": "One-hot 7x20 -> unchanged AMFusion -> channel-adaptive quadratic-residual TabM -> native32 mean regression; no spectrum.",
+  "parameters": 766310,
+  "alphabet": "ACDEFGHIKLMNPQRSTVWY",
+  "length": 7,
+  "channels": 20,
+  "width": 512,
+  "blocks": 3,
+  "members": 32,
+  "dropout": 0.1,
+  "quadratic": "blocks2/3: ReLU(z)+a_channel*ReLU(z)^2; zero initial coefficients; skip connections",
+  "training": {
+    "epochs": 300,
+    "patience": 30,
+    "min_delta": 1e-05,
+    "batch": 256,
+    "core_lr": 0.002,
+    "module_lr": 0.001,
+    "weight_decay": 0.0003,
+    "clip": 1.0,
+    "scheduler": "ReduceLROnPlateau patience8 factor0.5",
+    "epoch0": true,
+    "training_seed_offset": 1000,
+    "loss": "per-native-head MSE",
+    "label": "identity, no new scaling",
+    "selection": "historical float32 validation RMSE"
+  },
+  "seeds": [
+    17,
+    43,
+    44,
+    45,
+    46
+  ],
+  "protocol_sha256": "cdf27f6e602d3eb27117bdc15a2bb250cb3d6c3a3dfdfd7ce7f29b801679c6cc"
+}

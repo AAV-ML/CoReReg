@@ -1,0 +1,8 @@
+{
+  "test_n": 30549,
+  "development_sha256": "10c18c1a758d3374dc8590f41b1828d142799f650e2b47837ddbdecf7987f19c",
+  "test_files": {
+    "D:\\PythonProject\\Net\\CoReReg_Project\\paper_results\\final_candidate_20261208\\data\\production\\test.npz": "b618bf4f3b61f6da0006d761aaae3ce6a314612e4b9174f0a9f3da421bfce7e1"
+  },
+  "train_label_sd": 4.256125560246497
+}

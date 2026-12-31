@@ -1,0 +1,9 @@
+{
+  "test_n": 7688,
+  "development_sha256": "a9e2238c1ed062801fa39c21ddcf49ccf11073e4a03e2d4c2a06683b9e456277",
+  "test_files": {
+    "D:\\PythonProject\\Net\\CoReReg_Fit4Function_Final\\data\\HepG2_bind\\test_inputs.csv": "b7ef2e27781a60dff3fa0e16d1e75efbede81bc1a488703a3ede44967af9de30",
+    "D:\\PythonProject\\Net\\CoReReg_Fit4Function_Final\\data\\HepG2_bind\\heldout_targets.csv": "bb7b64664b425a99906582b76a59a3137919997d1a68e0c1801fe1649911488a"
+  },
+  "train_label_sd": 1.7002178139301822
+}

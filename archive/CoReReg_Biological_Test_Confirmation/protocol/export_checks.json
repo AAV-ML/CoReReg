@@ -1,0 +1,35 @@
+[
+  {
+    "figure": "Test1_position_confirmation",
+    "size": [
+      6549,
+      3369
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ]
+  },
+  {
+    "figure": "Test2_fixed_residue_combinations",
+    "size": [
+      5469,
+      2469
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ]
+  },
+  {
+    "figure": "Test3_profile_consistency",
+    "size": [
+      4381,
+      2229
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ]
+  }
+]

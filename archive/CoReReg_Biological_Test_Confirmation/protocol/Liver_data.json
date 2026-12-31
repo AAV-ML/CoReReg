@@ -1,0 +1,9 @@
+{
+  "test_n": 9863,
+  "development_sha256": "319302446a525b1c536969f82953ac4b501582b8c1cc81e926130a33d6f27a17",
+  "test_files": {
+    "D:\\PythonProject\\Net\\CoReReg_Fit4Function_Final\\data\\Liver\\test_inputs.csv": "e3a57041a79983bd4b7ddeb30afc8e07c94445f236250795412d649f6259f052",
+    "D:\\PythonProject\\Net\\CoReReg_Fit4Function_Final\\data\\Liver\\heldout_targets.csv": "e8aa216add973d1acf571e65047d299ff6c613b04ddbf53cf9f5fde54693349c"
+  },
+  "train_label_sd": 1.4807739377292024
+}

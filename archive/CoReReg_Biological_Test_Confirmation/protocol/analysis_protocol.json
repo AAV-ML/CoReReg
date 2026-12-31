@@ -1,0 +1,75 @@
+{
+  "model_frozen": true,
+  "new_training": false,
+  "independent_test_access": true,
+  "analysis_partition": "test",
+  "reference_partition": "validation",
+  "historical_exposure": "Production test previously used; other tasks historical use documented in data audit",
+  "checkpoint_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "tasks": [
+    "Production",
+    "Production2",
+    "HepG2_bind",
+    "HepG2_tr",
+    "THLE_bind",
+    "THLE_tr",
+    "Liver"
+  ],
+  "models": [
+    "tabm",
+    "am_tabm",
+    "am_quadratic"
+  ],
+  "analysis_rng": 20261215,
+  "positions": "1..7 are inserted peptide positions, not capsid VP1 residue numbers",
+  "pfi": {
+    "n": 2048,
+    "repeats": 3,
+    "metric": "MSE(permuted)-MSE(original), divided by train-label variance",
+    "permutation": "within fixed test subset; same permutations for seeds/models"
+  },
+  "interactions": {
+    "n": 512,
+    "donors": 2,
+    "all_pairs": 21,
+    "formula": "f(x)-f(x_i<-d_i)-f(x_j<-d_j)+f(x_ij<-d_ij)",
+    "score": "RMS calculated separately over 512 backgrounds per donor; average two donor RMS, then five seeds; normalized by unchanged train-label SD"
+  },
+  "residue_profile": {
+    "n_background": 256,
+    "all_positions": 7,
+    "all_residues": 20,
+    "centering": "frozen original validation frequencies; same centering reference"
+  },
+  "residue_pair_grid": {
+    "top_pairs_per_task": 2,
+    "selection": "14 position pairs copied from validation analysis before test inference; no re-selection",
+    "n_background": 128,
+    "different_from_ranking_subset": true,
+    "all_combinations": 400,
+    "centering": "weighted double centering using frozen original validation frequencies",
+    "minimum_observed_validation_support_for_examples": 20
+  },
+  "attention": {
+    "rows": "learned prompt/output slots",
+    "columns": "input peptide positions",
+    "warning": "attention is not residue contact or causal interaction"
+  },
+  "caveats": [
+    "perturbed sequences can be off distribution",
+    "seed SD is not biological replicate uncertainty",
+    "candidate grids selected on validation only; no test-driven reselection",
+    "no wet-lab validation",
+    "same-library tasks and different label-available subsets"
+  ],
+  "source_hashes": {
+    "model.py": "12f2dd809482609e5b02a166ab0d17144615b11424b53f61890e08652d84e49f",
+    "analyze.py": "d9fb6aeae11ba6cbe82d871fe37d36d80b7ac071d2f20b9a3eaf513c50036e5c"
+  }
+}

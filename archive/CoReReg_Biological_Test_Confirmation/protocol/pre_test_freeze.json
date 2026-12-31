@@ -1,0 +1,184 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "models": [
+    "tabm",
+    "am_tabm",
+    "am_quadratic"
+  ],
+  "candidates": {
+    "HepG2_bind_selected_pairs": {
+      "method": "largest five-seed CoReReg interaction RMS, exploratory",
+      "pairs": [
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          7
+        ]
+      ]
+    },
+    "HepG2_tr_selected_pairs": {
+      "method": "largest five-seed CoReReg interaction RMS, exploratory",
+      "pairs": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "Liver_selected_pairs": {
+      "method": "largest five-seed CoReReg interaction RMS, exploratory",
+      "pairs": [
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    "Production2_selected_pairs": {
+      "method": "largest five-seed CoReReg interaction RMS, exploratory",
+      "pairs": [
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          7
+        ]
+      ]
+    },
+    "Production_selected_pairs": {
+      "method": "largest five-seed CoReReg interaction RMS, exploratory",
+      "pairs": [
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    "THLE_bind_selected_pairs": {
+      "method": "largest five-seed CoReReg interaction RMS, exploratory",
+      "pairs": [
+        [
+          5,
+          7
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    "THLE_tr_selected_pairs": {
+      "method": "largest five-seed CoReReg interaction RMS, exploratory",
+      "pairs": [
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ]
+    }
+  },
+  "named_examples": [
+    [
+      "THLE_bind",
+      5,
+      7,
+      "P",
+      "D"
+    ],
+    [
+      "THLE_bind",
+      5,
+      7,
+      "P",
+      "N"
+    ],
+    [
+      "THLE_bind",
+      5,
+      7,
+      "P",
+      "G"
+    ],
+    [
+      "HepG2_bind",
+      4,
+      7,
+      "D",
+      "R"
+    ],
+    [
+      "HepG2_tr",
+      2,
+      3,
+      "K",
+      "D"
+    ],
+    [
+      "Liver",
+      3,
+      4,
+      "E",
+      "W"
+    ],
+    [
+      "Production",
+      3,
+      4,
+      "D",
+      "I"
+    ]
+  ],
+  "new_training": false,
+  "hyperparameter_changes": false,
+  "centering": "frozen validation frequency weights",
+  "statistical_scope": "descriptive replication; no significance selection or new candidates",
+  "comparisons": [
+    "7-position ranking Spearman and top1/top3 retention",
+    "21-pair ranking Spearman",
+    "all 5600 fixed residue-pair signs and magnitudes",
+    "same seven named examples including prior disagreements",
+    "140-coordinate residue profile agreement and observed support >=20",
+    "attention/PFI alignment and inference-only bypass"
+  ],
+  "validation_source_hashes": {
+    "source\\analyze.py": "c35c82d9f6754f762b09ca44ebc16e1e1d3e80fa142d76df205c5429b45c25ee",
+    "source\\finalize.py": "b1d951ed5404e870d69ca3da4d7935a4d5e18ffabe7a92bc3077a767c917dbe9",
+    "source\\frozen_model_reference.py": "12f2dd809482609e5b02a166ab0d17144615b11424b53f61890e08652d84e49f",
+    "source\\report_figures.py": "318f83d55b14279690e5583db5b133fe8303a34e0b986bc97857e7dad33a008c",
+    "source\\summarize.py": "5825a8e0a58b274c6a93dcf00f7fffb4f11e3a648aafe94494133c3208c7c117",
+    "protocol\\HepG2_bind_selected_pairs.json": "73245317ae0bb16534e672dcbf263f5bb33370e2bc3edde3cdf36ebbec74375f",
+    "protocol\\HepG2_tr_selected_pairs.json": "a00e08b3ec7431276ff3c2181121f48dcc370f00172102d47a9b20ceabaedef6",
+    "protocol\\Liver_selected_pairs.json": "0237b95269b5fcf096132b00ce2402a6c1c8e7a898915d5f93d063d3707cc039",
+    "protocol\\Production2_selected_pairs.json": "bf4973427ffae28893a6dcf1e261a2341a6491e634dd5f18162704c87180c268",
+    "protocol\\Production_selected_pairs.json": "07ef821bc57c4217e7fc025606102aeebdbecb3b3f3349705dfd19aac666130c",
+    "protocol\\THLE_bind_selected_pairs.json": "1838098d701a96ea550cccf9c589d15ada8e9668ec99ef57e0986ad4e0134abe",
+    "protocol\\THLE_tr_selected_pairs.json": "70c6cc3c7122a500ae81c8dc107384dabff64af6cb9ee5746c2e6abb317ade37"
+  }
+}

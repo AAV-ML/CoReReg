@@ -1,0 +1,13 @@
+{
+  "method": "14 position pairs copied from validation analysis before test inference; no re-selection",
+  "pairs": [
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      5
+    ]
+  ]
+}
